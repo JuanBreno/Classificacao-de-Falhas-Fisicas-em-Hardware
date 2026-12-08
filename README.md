@@ -9,6 +9,7 @@
 > **Autor:** Juan Breno de Araújo Silva  
 > **Categoria:** Tema 1 — Classificação de Imagens (*Image Classification*)  
 > **Dataset:** [PKU-Market-PCB (`akhatova/pcb-defects`)](https://www.kaggle.com/datasets/akhatova/pcb-defects)
+> Link do código no Colab: https://colab.research.google.com/drive/1R-6C6_ANE3ZhiI8dpoqBl5ElV8K2zoaB?usp=sharing
 
 ---
 
